@@ -1,0 +1,1 @@
+{"downloadUrl":"","latestVersion":"0.1.0","releaseNotes":"9router-nano 0.1.0 — first build of the personal fork: rebranded from 9router-go, default port 20128, light defaults baked in (GOMAXPROCS=2, GOGC=50, 256MiB memory limit), dashboard reskinned dark with an emerald accent, update channel disabled (no upstream to check)."}
