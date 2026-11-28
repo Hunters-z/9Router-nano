@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0b0e13" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="9router-nano" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>9router-nano - High-Throughput AI Gateway</title>
+    <script>
+      // Terapkan tema tersimpan SEBELUM first paint, supaya halaman tidak
+      // kedip gelap dulu saat pengguna memilih terang (dan sebaliknya).
+      // Default: gelap, sama seperti sebelumnya. Tanpa file/origin baru.
+      try {
+        var __t = localStorage.getItem('9router-nano-theme') || localStorage.getItem('theme')
+        var __dark = __t ? __t === 'dark' : true
+        document.documentElement.classList.toggle('dark', __dark)
+        document.documentElement.classList.toggle('light', !__dark)
+        var __m = document.querySelector('meta[name="theme-color"]')
+        if (__m) __m.setAttribute('content', __dark ? '#0b0e13' : '#fdfaf6')
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[#0b0e13] text-[#e1e2ea] font-sans antialiased selection:bg-[#10b981]/30 selection:text-white">
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
